@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novruz Bayramı</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #66BB6A, #AED581, #C8E6C9);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .hero {
+            position: relative;
+            height: 60vh;
+            min-height: 400px;
+            background: url('https://www.advantour.com/img/azarbaijan/traditions/novruz.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+            flex: 0 0 auto;
+        }
+        .hero-content { max-width: 800px; padding: 20px; }
+        .hero h1 { font-size: 3.5em; margin-bottom: 10px; }
+        .hero p { font-size: 1.4em; margin-bottom: 20px; }
+        .hero .poem { font-style: italic; font-size: 1.2em; }
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.85);
+            flex: 0 0 auto;
+        }
+        .video-box {
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 10px;
+            z-index: 1000;
+            margin: 40px 0;
+            flex: 0 0 auto;
+        }
+        .video-iframe {
+            width: 299px;
+            height: 176px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            border: none;
+        }
+        .traditions {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 50px;
+            max-width: 1100px;
+            margin: auto;
+            flex: 1 0 auto;
+        }
+        .tradition-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            transition: 0.3s;
+        }
+        .tradition-card:hover { transform: translateY(-10px); }
+        .tradition-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .tradition-info { padding: 20px; text-align: center; }
+        .tradition-info h3 { color: #388E3C; margin-bottom: 10px; }
+        footer {
+            background: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: auto;
+            flex: 0 0 auto;
+        }
+        footer h2 { font-size: 2em; margin-bottom: 15px; }
+        footer p { font-size: 1.1em; margin-bottom: 10px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        footer .poem { font-style: italic; margin: 20px 0; font-size: 1.2em; }
+        @media (max-width: 768px) {
+            .traditions { grid-template-columns: 1fr; }
+            .video-iframe { width: 90%; height: auto; aspect-ratio: 16/9; }
+            .hero { height: 50vh; }
+            .hero h1 { font-size: 2.5em; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>🌸 Novruz Bayramınız Mübarək Olsun! 🌸</h1>
+            <p>Azərbaycan xalqının ən sevimli bahar bayramı gəldi!</p>
+            <div class="poem">
+                Tonqal sönər, amma ümid yanar...<br>
+                Bahar gəlir, yeni il başlayar!
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <h2>Novruz ənənələrimiz</h2>
+        <p>Tonqal tullanmaqdan xonçaya qədər...</p>
+    </header>
+
+    <div class="video-box">
+        <iframe class="video-iframe" src="https://www.youtube.com/embed/G622qy18_3I" allowfullscreen></iframe>
+    </div>
+
+    <section class="traditions">
+
+        <div class="tradition-card">
+            <img src="https://c8.alamy.com/comp/M7HMPK/novruz-national-azerbaijan-holiday-spring-new-year-celebration-concept-M7HMPK.jpg" alt="Xonça">
+            <div class="tradition-info">
+                <h3>Xonça</h3>
+                <p>Bayram süfrəsinin mərkəzi nimçə — səməni, yumurta, şam, şirniyyat və qozla bəzədilir. Bolluq və rifahı simvolizə edir, ailə birliyini vurğulayır.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://c8.alamy.com/comp/M7HMW6/novruz-in-azerbaijan-colored-eggs-for-easter-and-traditional-sweets-M7HMW6.jpg" alt="Rəngli Yumurtalar">
+            <div class="tradition-info">
+                <h3>Rəngli Yumurtalar</h3>
+                <p>Yeni həyat və baharın simvolu. Yumurtalar boyanır, naxışlanır və döyüşdürmə oyunu oynanılır, uğur gətirir.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://aze.media/wp-content/uploads/2021/03/tonqal_novruz_130219.jpg" alt="Tonqal">
+            <div class="tradition-info">
+                <h3>Tonqal</h3>
+                <p>Axır çərşənbədə yandırılır, üzərindən tullanaraq köhnə ilin pislikləri geridə qoyulur, təmizlənmə ritualları keçirilir.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://azculture.uz/images/yalli-4.jpg" alt="Rəqs və Şənliklər">
+            <div class="tradition-info">
+                <h3>Rəqs və Şənliklər</h3>
+                <p>Bayramda yallı və milli rəqslər oynanılır, meydanlarda şənlik, musiqi və əyləncə təşkil edilir, sevinc yayılır.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://thumbs.dreamstime.com/b/samani-abdomen-novruz-holiday-traditional-fresh-green-grass-symbol-spring-343484797.jpg" alt="Səməni">
+            <div class="tradition-info">
+                <h3>Səməni</h3>
+                <p>Buğda cücərdilib göyərdilir, təbiətin oyanışını və bolluğu simvolizə edir. Xonçanın mərkəzində yer alır, bərəkət gətirir.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://www.shutterstock.com/shutterstock/photos/1317831023/display_1500/stock-photo-novruz-tray-with-shekerbura-and-pakhlava-azerbaijan-traditional-pastry-for-spring-equinox-and-1317831023.jpg" alt="Şəkərbura və Paxlava">
+            <div class="tradition-info">
+                <h3>Şəkərbura və Paxlava</h3>
+                <p>Süfrənin dadlı şirniyyatlarıdır. Şəkərbura ayı, paxlava tərəfləri təmsil edir; bolluq və xoşbəxtliyi ifadə edir, paylanır.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://media.istockphoto.com/id/918649570/photo/novruz-in-azerbaijan-concept-with-wheat-grass-sprouts-and-delicious-national-pastry.jpg?s=1024x1024&w=is&k=20&c=yNosv0XFWT272IVLsScnE_CewiPF5n2kD-BkgVQQxu0=" alt="Papak atma">
+            <div class="tradition-info">
+                <h3>Papak atma</h3>
+                <p>Qapıya papaq atılır, ev sahibi içini şirniyyat, meyvə, hədiyyə və ya pul ilə doldurub qaytarır. Bayramda bolluq, paylaşma və sevinc simvolu olan əyləncəli ümumi adətdir, papağın içi dolu olur.</p>
+            </div>
+        </div>
+
+        <div class="tradition-card">
+            <img src="https://thumbs.dreamstime.com/b/novruz-holiday-azerbaijan-traditional-elements-illustration-140429011.jpg" alt="Qulaq falı">
+            <div class="tradition-info">
+                <h3>Qulaq falı</h3>
+                <p>Axır çərşənbə axşamı qapı və ya pəncərə altına qulaq asılır, eşidilən ilk söz gələcək ilin falı sayılır. Xoş sözlər üçün evlərdə diqqət artır, ən maraqlı və simvolik adətlərdən biridir!</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <h2>Novruz Bayramınız Mübarək Olsun! 🌱🔥🥚</h2>
+        <p>Qoy bu bahar yeni başlanğıclar, bolluq və sevinc gətirsin. Evinizdə səməni göyərsin, süfrəniz şirin olsun!</p>
+        <p class="poem">
+            Bahar gəlir, çiçək açır,<br>
+            Ürəklər sevgiylə dolur.<br>
+            Novruzla yeni il başlayır,<br>
+            Xoşbəxtlik hamıya qonur!
+        </p>
+        <p style="margin-top: 30px; font-size: 0.9em;">© 2026 Novruz Bayramı Səhifəsi</p>
+    </footer>
+
+</body>
+</html>
